@@ -22,13 +22,13 @@ export const LIST_PROJECTS: Project[] = [
       image: "/projects/escritos-literarios.JPG",
       tags: ["Astro", "JavaScript", "CSS"],
       githubUrl: "https://github.com/ivanfc7/escritos-literarios",
-      demoUrl: "https://escritos-literarios.vercel.app",
+      demoUrl: "https://oasisliterario.vercel.app",
       featured: true,
       properties: [
-        "Sitio web estático con arquitectura frontend.",
+        "Sitio web de tipo blog.",
         "Temas: oscuro, claro y sepia.",
-        "Sección de cuentos y poemas.",
-        "Imágenes y metadatos de las publicaciones.",
+        "Secciones de cuentos y poemas.",
+        "Busquedas dinamicas entre las publicaciones.",
         "Tipografía y estilos acordes a una página literaria."
       ],
       solvedDescription: "El sitio busca ser un espacio personal para la publicación de cuentos, relatos cortos y poemas. Un sitio adecuado para compartir la literatura en un ambiente apropiado y quizá de forma más dinámica que compartirlo en una red social.",

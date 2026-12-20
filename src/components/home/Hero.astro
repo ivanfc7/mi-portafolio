@@ -17,12 +17,12 @@ import { Github, Linkedin, FileDown, Mail,ArrowUpRight } from "lucide-astro"
   
     <div class="flex flex-col sm:flex-row gap-4 mt-8">
       <a 
-        href="/cv_IvanFloresCalle.pdf" 
+        href={`${import.meta.env.BASE_URL}/cv_IvanFloresCalle.pdf`} 
         target="_blank" 
         class="group px-6 py-3 rounded-xl bg-(--accent) text-zinc-950 font-semibold hover:opacity-95 transition-all duration-300 shadow-(--accent-shadow) hover:-translate-y-0.5 flex items-center gap-2"
       > 
         <FileDown class="w-4 h-4 transition-transform group-hover:translate-y-0.5" />
-        <span>Descargar CV</span>
+        <span>Ver CV</span>
       </a>
       <a 
         href="mailto:ivanflorescalle128@gmail.com"
